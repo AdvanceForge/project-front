@@ -1,0 +1,22 @@
+th, td {
+    border: 2px solid rebeccapurple;
+    padding: 3px;
+}
+
+.pgn_btn_styled.current {
+    color: darkblue;
+    font-weight: bold;
+}
+
+#t1 {
+    background-color: #daffc3
+}
+
+#t1 th {
+    background-color: #8cb7ff;
+}
+
+#t1 tr:hover {
+    background-color: #9cffa4;
+    transition: background-color .3s;
+}
